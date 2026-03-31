@@ -33,6 +33,5 @@ body {
 
 .cells {
     padding: 28px;
-    margin: 0;
-    flex-grow: 1;
+    flex: 1;
 }
