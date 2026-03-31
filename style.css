@@ -1,0 +1,38 @@
+* {
+    border: 1px solid black;
+}
+.body,.container {
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+body {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    height: 960px;
+    width: 960px;
+    
+}
+.btn{
+    background-color: dodgerblue;
+    width: 92px;
+    height: 64px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.cells {
+    padding: 28px;
+    margin: 0;
+    flex-grow: 1;
+}
